@@ -8,6 +8,7 @@
   flex: 0 0 auto;
 }
 ```
+(todo: fix pinned tabs)
 
 ## Hide the tab bar
 
