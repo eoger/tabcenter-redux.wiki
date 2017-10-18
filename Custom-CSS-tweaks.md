@@ -9,6 +9,16 @@
 }
 ```
 
+## Hide the tab bar
+
+(the one containing the new tab button/search)
+
+```css
+#topmenu {
+  display: none;
+}
+```
+
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
