@@ -1,3 +1,14 @@
+# For Tab Center Redux
+
+## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
+```css
+#tablist {
+  flex-direction: column-reverse;
+  display: flex;
+  flex: 0 0 auto;
+}
+```
+
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
