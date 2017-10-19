@@ -20,7 +20,7 @@
 }
 ```
 
-## Reduce the height of tabs
+## Reduce the height of compact tabs
 ```css
 #tablist.shrinked .tab:not(.pinned) {
   height: 29px;
