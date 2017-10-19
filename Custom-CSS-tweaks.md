@@ -1,4 +1,5 @@
 # For Tab Center Redux
+To add custom CSS for Tab Center Redux open about:addons in your browser bar. Then select "Tab Center Redux" and scroll to the bottom. There you'll find the custom CSS editor.
 
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 ```css
