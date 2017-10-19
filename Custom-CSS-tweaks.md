@@ -22,8 +22,8 @@
 
 ## Reduce the height of tabs
 ```css
-.tab:not(.pinned) {
-  height: 29px !important;
+#tablist.shrinked .tab:not(.pinned) {
+  height: 29px;
 }
 ```
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
