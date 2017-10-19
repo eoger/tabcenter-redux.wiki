@@ -21,6 +21,14 @@ To add custom CSS for Tab Center Redux open about:addons in your browser bar. Th
 }
 ```
 
+## Hide the new tab button
+
+```css
+#newtab {
+  display: none;
+}
+```
+
 ## Reduce the height of compact tabs
 ```css
 #tablist.shrinked .tab:not(.pinned) {
