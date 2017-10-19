@@ -8,8 +8,10 @@ To add custom CSS for Tab Center Redux open about:addons in your browser bar. Th
   display: flex;
   flex: 0 0 auto;
 }
+.tab.pinned {
+  order: 1;
+}
 ```
-(todo: fix pinned tabs)
 
 ## Hide the tab bar
 
