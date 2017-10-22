@@ -42,10 +42,10 @@ You will find the custom CSS editor at the bottom of that page.
 }
 ```
 
-## Reduce the height of compact tabs
+## Reduce height of compact tabs
 ```css
-#tablist.shrinked .tab {
-  height: 29px;
+#tablist-wrapper.shrinked .tab:not(.pinned) {
+  height: 29px !important;
 }
 ```
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
