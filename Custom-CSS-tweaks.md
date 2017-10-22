@@ -1,5 +1,9 @@
 # For Tab Center Redux
-To add custom CSS for Tab Center Redux open about:addons in your browser bar. Then select "Tab Center Redux" and scroll to the bottom. There you'll find the custom CSS editor.
+To add custom CSS, open the extension's preferences page by either:
+- Clicking on the gear icon in the sidebar.
+- Or navigating to `about:addons` then clicking on the *Tab Center Redux* `Preferences` button.
+
+You will find the custom CSS editor at the bottom of that page.
 
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 ```css
@@ -13,9 +17,16 @@ To add custom CSS for Tab Center Redux open about:addons in your browser bar. Th
 }
 ```
 
-## Hide the tab bar
+## Enable tab loading burst ([experimental](https://github.com/eoger/tabcenter-redux/commit/2e86c310347972ebf5ed07d4756560ca26571b85))
 
-(the one containing the new tab button/search)
+
+```css
+.tab-loading-burst {
+  display: block;
+}
+```
+
+## Hide the top menu (New Tab/Search)
 
 ```css
 #topmenu {
@@ -23,7 +34,7 @@ To add custom CSS for Tab Center Redux open about:addons in your browser bar. Th
 }
 ```
 
-## Hide the new tab button
+## Hide the New Tab button
 
 ```css
 #newtab {
