@@ -44,7 +44,7 @@ You will find the custom CSS editor at the bottom of that page.
 
 ## Reduce the height of compact tabs
 ```css
-#tablist.shrinked .tab:not(.pinned) {
+#tablist.shrinked .tab {
   height: 29px;
 }
 ```
