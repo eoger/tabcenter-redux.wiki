@@ -50,6 +50,23 @@ You will find the custom CSS editor at the bottom of that page.
   height: 29px !important;
 }
 ```
+
+## Autohide scrollbar
+
+```css
+#tablist {
+  margin-right: -19px; /* On KDE's Breeze theme; adjust as needed */
+  transition: margin-right 0s 1s;
+}
+#tablist:hover {
+  margin-right: 0px;
+  transition: margin-right 0s 4s;
+}
+#tablist-wrapper {
+  overflow-x: hidden;
+}
+```
+
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
