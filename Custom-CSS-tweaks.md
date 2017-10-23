@@ -54,8 +54,11 @@ You will find the custom CSS editor at the bottom of that page.
 ## Autohide scrollbar
 
 ```css
+.tab {
+  max-width: 100vw;
+}
 #tablist {
-  margin-right: -19px; /* On KDE's Breeze theme; adjust as needed */
+  margin-right: -19px; /* Value from KDE's Breeze theme; adjust as needed */
   transition: margin-right 0s 1s;
 }
 #tablist:hover {
