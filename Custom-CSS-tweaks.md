@@ -1,4 +1,5 @@
 # For Tab Center Redux
+
 To add custom CSS, open the extension's preferences page by either:
 - Clicking on the gear icon in the sidebar.
 - Or navigating to `about:addons` then clicking on the *Tab Center Redux* `Preferences` button.
@@ -6,6 +7,7 @@ To add custom CSS, open the extension's preferences page by either:
 You will find the custom CSS editor at the bottom of that page.
 
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
+
 ```css
 #tablist {
   flex-direction: column-reverse;
@@ -18,7 +20,6 @@ You will find the custom CSS editor at the bottom of that page.
 ```
 
 ## Enable tab loading burst ([experimental](https://github.com/eoger/tabcenter-redux/commit/2e86c310347972ebf5ed07d4756560ca26571b85))
-
 
 ```css
 .tab-loading-burst {
@@ -43,6 +44,7 @@ You will find the custom CSS editor at the bottom of that page.
 ```
 
 ## Reduce height of compact tabs
+
 ```css
 #tablist-wrapper.shrinked .tab:not(.pinned) {
   height: 29px !important;
@@ -51,6 +53,7 @@ You will find the custom CSS editor at the bottom of that page.
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
+
 ```css
 #tabbrowser-tabs {
   visibility: collapse;
@@ -58,6 +61,14 @@ You will find the custom CSS editor at the bottom of that page.
 ```
 
 ## Hide header at top of the sidebar
+
+```css
+#sidebar-box #sidebar-header {
+  visibility: collapse;
+}
+```
+
+### Tab Center Redux only
 
 ```css
 #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header {
@@ -68,13 +79,21 @@ You will find the custom CSS editor at the bottom of that page.
 ## Reduce height of sidebar header
 
 ```css
-#sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header * {
+#sidebar-box #sidebar-header * {
   margin-top: -3px !important;
   margin-bottom: -3px !important;
 }
 ```
 
+## Set maximum width of the sidebar
+
+```css
+#sidebar-box {
+  max-width: 192px;
+}
+```
 ## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103)
+
 ```css
 /* Windows users might also want to consider setting
  * browser.tabs.drawInTitlebar to false in about:config
