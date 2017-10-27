@@ -365,4 +365,4 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 <img src="https://i.imgur.com/q9ddgoB.png" width="42%" />
 
 Installation:<br />
-<a href="gist.github.com/JZersche/e0b4c263a78178ec23b3fec8018b05c7#file-the-chrome-directory-and-userchrome-css-file-does-not-exist-by-default-it-will-need-to-be-created">
+<a href="https://gist.github.com/JZersche/e0b4c263a78178ec23b3fec8018b05c7#file-the-chrome-directory-and-userchrome-css-file-does-not-exist-by-default-it-will-need-to-be-created">
