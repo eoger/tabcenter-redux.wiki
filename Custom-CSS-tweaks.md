@@ -353,3 +353,17 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
     border-image-slice: 1;
 }
 ```
+
+## JZersche's zDark Theme
+A dark theme with azure accents with autoshrinking sidebar showing just the favicons, hidden scrollbar. 
+Mozilla Firefox 57.0b11 (Developer Edition)
+
+This theme assumes that you use Firefox 57+ with Dark theme enabled, 
+In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
+
+<img src="https://i.imgur.com/dGeWD4N.png" width="42%" />
+<img src="https://i.imgur.com/q9ddgoB.png" width="42%" />
+
+Installation:
+```css
+https://gist.github.com/JZersche/e0b4c263a78178ec23b3fec8018b05c7#file-the-chrome-directory-and-userchrome-css-file-does-not-exist-by-default-it-will-need-to-be-created
