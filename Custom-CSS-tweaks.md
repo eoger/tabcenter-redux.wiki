@@ -366,11 +366,14 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 Installation:<br />
 Create a new file named userChrome.css in 
-```%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\
 ```
-```%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\chrome
+%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\
 ```
-```%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\chrome\userChrome.css
+```
+%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\chrome
+```
+```
+%APPDATA%\Mozilla\Firefox\Profiles\79ra5pyc.dev-edition-default\chrome\userChrome.css
 ```
 Use the CSS code found here:
 (https://gist.github.com/JZersche/e0b4c263a78178ec23b3fec8018b05c7)
