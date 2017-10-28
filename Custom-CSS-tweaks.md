@@ -4,7 +4,7 @@ To add custom CSS, open the extension's preferences page by either:
 - Clicking on the gear icon in the sidebar.
 - Or navigating to `about:addons` then clicking on the *Tab Center Redux* `Options` button.
 
-You will find the custom CSS editor at the bottom of that page.
+You will find the Custom CSS at the bottom of that page.
 
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 
@@ -72,6 +72,7 @@ You will find the custom CSS editor at the bottom of that page.
 
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
+
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
 ```css
@@ -112,6 +113,7 @@ You will find the custom CSS editor at the bottom of that page.
   max-width: 192px;
 }
 ```
+
 ## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103)
 
 ```css
@@ -181,9 +183,9 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 <img src="https://dosowisko.net/Screenshot_20170930_205846.png" width="42%" />
 <img src="https://dosowisko.net/Screenshot_20170930_205911.png" width="42%" />
 
-Tab Center Redux's custom CSS:
+Tab Center Redux - Custom CSS:
 ```css
-/* Breeze */
+/* Plasma 5's Breeze */
 body.dark-theme {
   --tab-background-normal: 210, 9.289%, 21.045%;
   --tab-background-pinned: 210, 9.289%, 21.045%;
