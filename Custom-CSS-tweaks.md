@@ -183,7 +183,7 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 <img src="https://dosowisko.net/Screenshot_20170930_205846.png" width="42%" />
 <img src="https://dosowisko.net/Screenshot_20170930_205911.png" width="42%" />
 
-Tab Center Redux - Custom CSS:
+[CSS Code](#)
 ```css
 /* Plasma 5's Breeze */
 body.dark-theme {
