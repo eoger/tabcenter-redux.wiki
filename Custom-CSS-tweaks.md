@@ -180,8 +180,8 @@ A theme with autoshrinking sidebar showing just the favicons, autohiding scrollb
 
 This theme assumes that you use Firefox 57+ with Dark theme, Compact density and that you set Breeze Dark as a window decoration theme for Firefox (personally I'm using Breeze everywhere, but have Breeze Dark override for Firefox, as it looks better there). Also, in Tab Center Redux's settings you should toggle the dark theme on.
 
-<img src="https://dosowisko.net/Screenshot_20170930_205846.png" width="42%" />
-<img src="https://dosowisko.net/Screenshot_20170930_205911.png" width="42%" />
+<img src="https://dosowisko.net/Screenshot_20170930_205846.png" width="49%" />
+<img src="https://dosowisko.net/Screenshot_20170930_205911.png" width="49%" />
 
 [CSS Code](#)
 ```css
@@ -363,7 +363,7 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 This theme assumes that you use Firefox 57+ with Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
-<img src="https://i.imgur.com/dGeWD4N.png" width="42%" />
-<img src="https://i.imgur.com/q9ddgoB.png" width="42%" />
+<img src="https://i.imgur.com/dGeWD4N.png" width="49%" />
+<img src="https://i.imgur.com/q9ddgoB.png" width="49%" />
 
 [CSS Code](https://gist.github.com/JZersche/192a7eceac601921a8730dde967cf422)
