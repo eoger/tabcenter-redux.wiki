@@ -364,4 +364,4 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 <img src="https://i.imgur.com/dGeWD4N.png" width="42%" />
 <img src="https://i.imgur.com/q9ddgoB.png" width="42%" />
 
-[CSS Code](https://gist.github.com/JZersche/e0b4c263a78178ec23b3fec8018b05c7)
+[CSS Code](https://gist.github.com/JZersche/192a7eceac601921a8730dde967cf422)
