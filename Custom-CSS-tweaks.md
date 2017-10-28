@@ -2,7 +2,7 @@
 
 To add custom CSS, open the extension's preferences page by either:
 - Clicking on the gear icon in the sidebar.
-- Or navigating to `about:addons` then clicking on the *Tab Center Redux* `Preferences` button.
+- Or navigating to `about:addons` then clicking on the *Tab Center Redux* `Options` button.
 
 You will find the custom CSS editor at the bottom of that page.
 
