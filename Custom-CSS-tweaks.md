@@ -176,7 +176,7 @@ You will find the Custom CSS at the bottom of that page.
 
 # Complete look'n'feels
 ## Plasma 5's Breeze
-A theme with autoshrinking sidebar showing just the favicons, autohiding scrollbar and neat integration with Plasma's Breeze window decorations.
+A theme with autoshrinking sidebar showing just the favicons, with neat integration with Plasma's Breeze window decorations.
 
 This theme assumes that you use Firefox 57+ with Dark theme, Compact density and that you set Breeze Dark as a window decoration theme for Firefox (personally I'm using Breeze everywhere, but have Breeze Dark override for Firefox, as it looks better there). Also, in Tab Center Redux's settings you should toggle the dark theme on.
 
@@ -227,24 +227,6 @@ body.dark-theme {
   height: 100%;
   top: 0px;
 }
-
-
-/* Autohiding scrollbar */
-.tab {
-  max-width: 100vw;
-}
-#tablist {
-  margin-right: -19px;
-  transition: margin-right 0s 1s;
-}
-#tablist:hover {
-  margin-right: 0px;
-  transition: margin-right 0s 4s;
-}
-#tablist-wrapper {
-  overflow-x: hidden;
-}
-
 
 /* Loading burst */
 .tab-loading-burst, .tab-loading-burst:before {
