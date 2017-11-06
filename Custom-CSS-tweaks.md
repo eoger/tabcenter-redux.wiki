@@ -349,6 +349,3 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 <img src="https://i.imgur.com/q9ddgoB.png" width="49%" />
 
 [CSS Code](https://gist.github.com/JZersche/192a7eceac601921a8730dde967cf422)
-<br><br>
-<b>Note:</b> This is a PRE-RELEASE Theme
-There are a few other things which require adjustment. The theme works and displays as intended, as shown in the images. The tab hover background is currently not setup yet. There is a #09f-#fff->#f0f and then a #00f background gradient for testing purposes. You could even fix this yourself, just finding the right color combination but it will be fixed eventually, likely by November 5th.
