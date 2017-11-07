@@ -347,6 +347,7 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 <img src="https://i.imgur.com/m4sgfp2.png" width="49%" />
 <img src="https://i.imgur.com/kTD3fMI.png" width="49%" />
-<img src="https://i.imgur.com/KO5bTYZ.png" width="39%" />
+
+<span style="color: red; font-weight: bold;">Note:</span> Close tabs by moving the cursor to the end of the tab and clicking. The close tab button is hidden for now.
 
 [CSS Code](https://gist.github.com/JZersche/192a7eceac601921a8730dde967cf422)
