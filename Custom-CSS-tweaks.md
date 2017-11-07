@@ -345,7 +345,7 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 This theme assumes that you use Firefox 57+ with Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
-<img src="https://i.imgur.com/dGeWD4N.png" width="49%" />
-<img src="https://i.imgur.com/q9ddgoB.png" width="49%" />
+<img src="https://i.imgur.com/m4sgfp2.png" width="49%" />
+<img src="https://i.imgur.com/kTD3fMI.png" width="49%" />
 
 [CSS Code](https://gist.github.com/JZersche/192a7eceac601921a8730dde967cf422)
