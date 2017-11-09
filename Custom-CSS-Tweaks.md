@@ -347,7 +347,7 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 **Flat** ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ **Modern**
 <br><img src="https://i.imgur.com/ew9ZjNz.png" width="49%" />
-<img src="https://i.imgur.com/kTD3fMI.png" width="49%" />
+<img src="https://i.imgur.com/cQfSbF4.png" width="49%" />
 
 **Note:**<br> 
 **Close tabs by moving the cursor to the end of the tab and clicking.**
