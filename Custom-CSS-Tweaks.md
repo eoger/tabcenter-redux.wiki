@@ -355,4 +355,4 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 ### Install
 zDark [Flat](https://github.com/JZersche/mozilla-zdark/tree/flat)
-zDark [Modern](https://github.com/JZersche/mozilla-zdark/tree/modern)
+| [Modern](https://github.com/JZersche/mozilla-zdark/tree/modern)
