@@ -354,5 +354,5 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 <br>The close tab button is _hidden_ for now.
 
 ### Install
-zDark [Flat](https://github.com/JZersche/mozilla-zdark/tree/flat)
-| [Modern](https://github.com/JZersche/mozilla-zdark/tree/modern)
+zDark [Flat](https://github.com/JZersche/mozilla-zdark-tcr/tree/flat)
+| [Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
