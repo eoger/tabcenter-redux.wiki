@@ -180,8 +180,8 @@ A theme with autoshrinking sidebar showing just the favicons, with neat integrat
 
 This theme assumes that you use Firefox 57+ with Dark theme, Compact density and that you set Breeze Dark as a window decoration theme for Firefox (personally I'm using Breeze everywhere, but have Breeze Dark override for Firefox, as it looks better there). Also, in Tab Center Redux's settings you should toggle the dark theme on.
 
-<img src="https://dosowisko.net/Screenshot_20171030_203716.png" width="49%" />
-<img src="https://dosowisko.net/Screenshot_20171030_203804.png" width="49%" />
+<a href="https://dosowisko.net/Screenshot_20171030_203716.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203716.png" width="49%" /></a>
+<a href="https://dosowisko.net/Screenshot_20171030_203804.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203804.png" width="49%" /></a>
 
 [CSS Code](#)
 ```css
