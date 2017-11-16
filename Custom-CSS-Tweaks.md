@@ -227,10 +227,11 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 <a href="https://dosowisko.net/Screenshot_20171030_203716.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203716.png" width="49%" /></a>
 <a href="https://dosowisko.net/Screenshot_20171030_203804.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203804.png" width="49%" /></a>
 
-[CSS Code](#)
+### [CSS Code:](#)
 
 <details>
 <summary>Show/Hide CSS</summary>
+
 
 ```css
 /* Plasma 5's Breeze */
@@ -286,7 +287,8 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
 ```
 </details>
 
-[userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css):
+### [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css):
+
 
 <details>
 
