@@ -6,7 +6,10 @@ To add custom CSS, open the extension's preferences page by either:
 
 You will find the Custom CSS at the bottom of that page.
 
-## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
+## Use reversed tab order
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #tablist {
@@ -18,40 +21,60 @@ You will find the Custom CSS at the bottom of that page.
   order: 1;
 }
 ```
+</details>
 
 ## Enable tab loading burst ([experimental](https://github.com/eoger/tabcenter-redux/commit/2e86c310347972ebf5ed07d4756560ca26571b85))
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 .tab-loading-burst {
   display: block;
 }
 ```
+</details>
 
 ## Hide the top menu (New Tab/Search)
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #topmenu {
   display: none;
 }
 ```
+</details>
 
 ## Hide the New Tab button
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #newtab {
   display: none;
 }
 ```
+</details>
 
 ## Reduce height of compact tabs
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #tablist-wrapper.shrinked .tab:not(.pinned) {
   height: 29px !important;
 }
 ```
+</details>
 
 ## Autohide scrollbar
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 .tab {
@@ -69,19 +92,27 @@ You will find the Custom CSS at the bottom of that page.
   overflow-x: hidden;
 }
 ```
+</details>
 
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
+<details>
+<summary>Show/Hide CSS</summary>
+
 ```css
 #tabbrowser-tabs {
   visibility: collapse;
 }
 ```
+</details>
 
 ## Hide header at top of the sidebar
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #sidebar-box #sidebar-header {
@@ -89,15 +120,19 @@ You will find the Custom CSS at the bottom of that page.
 }
 ```
 
-### Tab Center Redux only
+Or for Tab Center Redux only:
 
 ```css
 #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header {
   visibility: collapse;
 }
 ```
+</details>
 
 ## Reduce height of sidebar header
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #sidebar-box #sidebar-header * {
@@ -105,16 +140,24 @@ You will find the Custom CSS at the bottom of that page.
   margin-bottom: -3px !important;
 }
 ```
+</details>
 
 ## Set maximum width of the sidebar
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #sidebar-box {
   max-width: 192px;
 }
 ```
+</details>
 
 ## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103)
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 /* Windows users might also want to consider setting
@@ -173,6 +216,7 @@ You will find the Custom CSS at the bottom of that page.
   height: 100vh;
 }
 ```
+</details>
 
 # Complete look'n'feels
 ## Plasma 5's Breeze
@@ -184,6 +228,10 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 <a href="https://dosowisko.net/Screenshot_20171030_203804.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203804.png" width="49%" /></a>
 
 [CSS Code](#)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
 ```css
 /* Plasma 5's Breeze */
 body.dark-theme {
@@ -236,7 +284,14 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
   filter: invert(100%);
 }
 ```
+</details>
+
 [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css):
+
+<details>
+
+<summary>Show/Hide CSS</summary>
+
 ```css
 @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
 
@@ -337,6 +392,7 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
     border-image-slice: 1;
 }
 ```
+</details>
 
 ## JZersche's zDark Theme
 A dark theme with azure accents with autoshrinking sidebar showing just the favicons, hidden scrollbar. 
