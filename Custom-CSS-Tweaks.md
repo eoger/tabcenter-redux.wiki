@@ -403,12 +403,17 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 This theme assumes that you use Firefox 57+ with Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
-### Install
-zDark [Flat](https://github.com/JZersche/mozilla-zdark-tcr/tree/flat)
-| [Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
+### [Install](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
+
+<details>
+
+<summary>Alternative Versions</summary>
+
+[Flat](https://github.com/JZersche/mozilla-zdark-tcr/tree/flat) |
+[Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
+
+</details>
 <br><img src="https://i.imgur.com/ew9ZjNz.png" width="49%" />
 <img src="https://i.imgur.com/cQfSbF4.png" width="49%" />
 
-**Note:**<br> 
-**Close tabs by moving the cursor to the end of the tab and clicking.**
-<br>The close tab button is _hidden_ for now.
+Note: Close tabs by moving the cursor to the end of the tab and clicking. The close tab button is _hidden_.
