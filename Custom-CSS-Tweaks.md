@@ -413,7 +413,7 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 [Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
 
 </details>
-<br><img src="https://i.imgur.com/ew9ZjNz.png" width="49%" />
-<img src="https://i.imgur.com/cQfSbF4.png" width="49%" />
+<br><a href="https://github.com/JZersche/mozilla-zdark-tcr/tree/flat" target="_blank" rel="noopener"><img src="https://i.imgur.com/ew9ZjNz.png" width="49%" /></a>
+<a href="https://github.com/JZersche/mozilla-zdark-tcr/tree/modern" target="_blank" rel="nopener"><img src="https://i.imgur.com/cQfSbF4.png" width="49%" /></a>
 
 Note: Close tabs by moving the cursor to the end of the tab and clicking. The close tab button is _hidden_.
