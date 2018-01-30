@@ -403,6 +403,8 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 This theme assumes that you use Firefox 57+ with Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
+Update 2018-01-29 | Tested and Working with Firefox Nightly 60.0a1
+
 ### [Install](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
 
 <details>
