@@ -424,9 +424,10 @@ Note: Close tabs by moving the cursor to the end of the tab and clicking. The cl
 ## JZersche's Dark Context Menus
 Changes the Context Menus to match the Dark Theme.
 **2018-03-06 | Tested and Working with Firefox Developer Edition 60.0b1**
-
+<summary>
 <details>
 [Dark Context Menus](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
 </details>
+</summary>
 
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="49% /></a>
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="49%" /></a>
