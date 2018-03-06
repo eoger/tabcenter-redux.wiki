@@ -429,4 +429,4 @@ Changes the Context Menus to match the Dark Theme.
 
 
 
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="49%" /></a>
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="70%" /></a>
