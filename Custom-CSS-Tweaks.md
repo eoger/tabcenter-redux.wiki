@@ -428,6 +428,8 @@ Changes the Context Menus to match the Dark Theme.<br />
 [Install (Opaque)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
  | [(Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Transparency).css)
 
-
+### Hide Right-Click Context Menu Icons
+Add `#contentAreaContextMenu > :-moz-any(menuitem,menu) > .menu-iconic-left {visibility:hidden!important;}`
+to your userChrome.css file
 
 <br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="98%" /></a>
