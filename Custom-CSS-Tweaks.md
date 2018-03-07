@@ -432,5 +432,6 @@ Changes the Context Menus to match the Dark Theme.<br />
 `#contentAreaContextMenu > :-moz-any(menuitem,menu) > .menu-iconic-left {visibility:hidden!important;}`
 <br>Add this to your userChrome.css file.<br><br><b>Note: This only hides icons on the right-click menu.</b><br><br>
 `--uc-light-bkgnd-color:#31363b99;` ─ Determines Context Menu Background Color.
-<br>for Azure colored context menus that match the theme better use #31363b ─ Add 99 to the end for transparency.
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/R0L8NYr.png" width="98%" /></a>
+<br>Use #064e9d for Blue ─ Add 99 to the end for transparency.
+<br>Use #31363b for Dark ─ Add 99 to the end for transparency.
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/fVAYlqR.png" width="98%" /></a>
