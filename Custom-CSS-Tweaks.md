@@ -425,8 +425,8 @@ Note: Close tabs by moving the cursor to the end of the tab and clicking. The cl
 Changes the Context Menus to match the Dark Theme.<br />
 **2018-03-06 | Tested and Working with Firefox Developer Edition 60.0b1**
 
-[Install (Opaque)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
-[ | (Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Transparency).css)
+[Install (Opaque) ](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
+|[ (Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Transparency).css)
 
 
 
