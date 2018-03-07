@@ -426,12 +426,12 @@ Changes the Context Menus to match the Dark Theme.<br />
 **2018-03-06 | Tested and Working with Firefox Developer Edition 60.0b1**
 
 [Install (Opaque)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
- | [(Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Transparency).css)
+ | [(Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Transparency).css) | [(Azure) (Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Azure%20Context%20Menus%20(Blue))
 
 ### Hide Right-Click Context Menu Icons
 `#contentAreaContextMenu > :-moz-any(menuitem,menu) > .menu-iconic-left {visibility:hidden!important;}`
 <br>Add this to your userChrome.css file.<br><br><b>Note: This only hides icons on the right-click menu.</b><br><br>
-`--uc-light-bkgnd-color:#31363b99;` ─ Determines Context Menu Background Color.
+`--uc-light-bkgnd-color:#31363b;` ─ Determines Context Menu Background Color.
 <br>Use #064e9d for Blue ─ Add 99 to the end for transparency.
 <br>Use #31363b for Dark ─ Add 99 to the end for transparency.
 <br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/fVAYlqR.png" width="98%" /></a>
