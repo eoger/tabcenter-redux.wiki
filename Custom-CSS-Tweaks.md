@@ -427,7 +427,7 @@ Changes the Context Menus to match the Dark Theme.<br />
 
 [Install (Opaque)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus.css)
  | [(Transparency)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Dark%20Context%20Menus%20(Translucent).css) | [(Blue)](https://github.com/JZersche/mozilla-zdark-tcr/blob/master/Azure%20Context%20Menus%20(Blue).css) | [(RGB Easy Edit)](https://github.com/JZersche/mozilla-zdark-tcr/edit/master/RGB%20Context%20Menus.css)<br />
-### _Use the RGB Version if you want to set your own colors._
+** _Use the RGB Version if you want to set your own colors._ **
 
 ### Hide Right-Click Context Menu Icons
 `#contentAreaContextMenu > :-moz-any(menuitem,menu) > .menu-iconic-left {visibility:hidden!important;}`
