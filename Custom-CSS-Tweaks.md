@@ -435,4 +435,4 @@ Changes the Context Menus to match the Dark Theme.<br />
 `--uc-light-bkgnd-color:#31363b;` ─ Determines Context Menu Background Color.
 <br>Use #064e9d for Blue ─ Add 99 to the end for transparency.
 <br>Use #31363b for Dark ─ Add 99 to the end for transparency.
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/fVAYlqR.png" width="98%" /></a>
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/4qvQ8Pu.png" width="98%" /></a>
