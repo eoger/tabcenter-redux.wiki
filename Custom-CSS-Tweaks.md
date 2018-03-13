@@ -411,8 +411,9 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 <summary>Alternative Versions</summary>
 
-[Flat](https://github.com/JZersche/mozilla-zdark-tcr/tree/flat) |
-[Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
+[Flat](https://github.com/JZersche/mozilla-zdark-tcr/tree/flat) | 
+[Modern](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern) | 
+[Modern B](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern-b)
 
 </details>
 <br><a href="https://github.com/JZersche/mozilla-zdark-tcr/tree/flat" target="_blank" rel="noopener"><img src="https://i.imgur.com/ew9ZjNz.png" width="49%" /></a>
