@@ -109,6 +109,19 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
+## Hide the horizontal tab strip and reveal it when showing the menu bar (ALT in most systems) [#15](https://github.com/eoger/tabcenter-redux/issues/15)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#toolbar-menubar[inactive="true"] + #TabsToolbar {
+  visibility: collapse !important;
+}
+```
+</details>
+
+
 ## Hide header at top of the sidebar
 
 <details>
