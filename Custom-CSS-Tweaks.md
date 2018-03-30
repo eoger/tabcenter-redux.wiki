@@ -94,6 +94,18 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
+## Change styling of unread tabs ([#283](https://github.com/eoger/tabcenter-redux/issues/283))
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab[notselectedsinceload="true"] {
+  font-style: italic;
+}
+```
+</details>
+
 ## Add white outline around favicons (dark theme)
 
 <details>
