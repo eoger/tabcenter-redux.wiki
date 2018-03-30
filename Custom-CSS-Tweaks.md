@@ -23,14 +23,14 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Enable tab loading burst ([experimental](https://github.com/eoger/tabcenter-redux/commit/2e86c310347972ebf5ed07d4756560ca26571b85))
+## Disable tab loading burst
 
 <details>
 <summary>Show/Hide CSS</summary>
 
 ```css
 .tab-loading-burst {
-  display: block;
+  display: none;
 }
 ```
 </details>
