@@ -35,6 +35,19 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
+## Disable attention indicator on pinned tabs
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab.pinned.wants-attention {
+  background-image: none !important;
+}
+```
+
+</details>
+
 ## Hide the top menu (New Tab/Search)
 
 <details>
@@ -94,7 +107,7 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Change styling of unread tabs ([#283](https://github.com/eoger/tabcenter-redux/issues/283))
+## Change styling of unread tabs [#283](https://github.com/eoger/tabcenter-redux/issues/283)
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -104,6 +117,19 @@ You will find the Custom CSS at the bottom of that page.
   font-style: italic;
 }
 ```
+</details>
+
+## Make pinned tab favicons grayscale
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab.pinned:not(.active) .tab-icon {
+  filter: grayscale(100%);
+}
+```
+
 </details>
 
 ## Add white outline around favicons (dark theme)
