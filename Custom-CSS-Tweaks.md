@@ -133,7 +133,6 @@ body.dark-theme .tab .tab-icon {
 
 # For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
 
-
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
 <details>
@@ -144,6 +143,8 @@ body.dark-theme .tab .tab-icon {
   visibility: collapse;
 }
 ```
+In [about:config](http://kb.mozillazine.org/About:config), it's recommended to set `browser.tabs.drawInTitlebar` to `false` after applying this tweak.
+
 </details>
 
 ## Hide the horizontal tab strip and reveal it when showing the menu bar (ALT in most systems) [#15](https://github.com/eoger/tabcenter-redux/issues/15)
@@ -171,6 +172,18 @@ You must install the [Tab Count in Window Title](https://addons.mozilla.org/addo
 }
 ```
 
+</details>
+
+## Move sidebar header to the bottom
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#sidebar-box {
+  -moz-box-direction: reverse;
+}
+```
 </details>
 
 ## Hide header at top of the sidebar
@@ -291,7 +304,7 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 <a href="https://dosowisko.net/Screenshot_20171030_203716.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203716.png" width="49%" /></a>
 <a href="https://dosowisko.net/Screenshot_20171030_203804.png" target="_blank" rel="noopener"><img src="https://dosowisko.net/Screenshot_20171030_203804.png" width="49%" /></a>
 
-### [CSS Code:](#)
+### [CSS Code:](#for-tab-center-redux)
 
 <details>
 <summary>Show/Hide CSS</summary>
