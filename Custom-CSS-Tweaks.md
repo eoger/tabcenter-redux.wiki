@@ -183,6 +183,9 @@ You must install the [Tab Count in Window Title](https://addons.mozilla.org/addo
 #sidebar-box {
   -moz-box-direction: reverse;
 }
+#sidebar-switcher-arrow {
+  transform: rotate(180deg);
+}
 ```
 </details>
 
