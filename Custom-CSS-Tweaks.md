@@ -119,19 +119,6 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Make pinned tab favicons grayscale
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-.tab.pinned:not(.active) .tab-icon {
-  filter: grayscale(100%);
-}
-```
-
-</details>
-
 ## Add white outline around favicons (dark theme)
 
 <details>
