@@ -206,6 +206,19 @@ Or for Tab Center Redux only:
 ```
 </details>
 
+## Dark sidebar border for dark theme [#244](https://github.com/eoger/tabcenter-redux/issues/244)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.sidebar-splitter {
+  border-left-color: #0C0C0D !important;
+  border-right-color: #0C0C0D !important;
+}
+```
+</details>
+
 ## Reduce height of sidebar header
 
 <details>
