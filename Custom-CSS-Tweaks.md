@@ -171,6 +171,20 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Hide sidebar with only one tab open
+
+You must install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-count-in-window-title/) extension for this tweak to work.
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#main-window[titlepreface="[1] "] #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] {
+  visibility: collapse;
+}
+```
+
+</details>
 
 ## Hide header at top of the sidebar
 
