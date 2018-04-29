@@ -329,10 +329,10 @@ This theme assumes that you use Firefox 57+ with Dark theme, Compact density and
 ```css
 /* Plasma 5's Breeze */
 body.dark-theme {
-  --tab-background-normal: 210, 9.289%, 21.045%;
-  --tab-background-pinned: 210, 9.289%, 21.045%;
-  --tab-background-active: 221, 41.4%, 53.1%;
-  --tab-background-hover: 222, 28.3%, 35.55%;
+  --tab-background-normal: hsl(210, 9.289%, 21.045%);
+  --tab-background-pinned: hsl(210, 9.289%, 21.045%);
+  --tab-background-active: hsl(221, 41.4%, 53.1%);
+  --tab-background-hover: hsl(222, 28.3%, 35.55%);
   --tab-border-color: hsla(0, 0%, 0%, 0.06);
   --menu-background: hsl(210, 9.289%, 21.045%);
 }
