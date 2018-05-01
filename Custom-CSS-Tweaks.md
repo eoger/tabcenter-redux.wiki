@@ -501,7 +501,7 @@ In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'A
 
 
 **Update 2018-5-01 | Tested and Working with Firefox Nightly 60.0b16**
-**Update 2018-1-29 | Tested and Working with Firefox Nightly 60.0a1**
+<br>**Update 2018-1-29 | Tested and Working with Firefox Nightly 60.0a1**
 <br>**Modern-B | Uses a White Background for .tab.active:hover:not(.pinned)**
 
 ### [Install](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
