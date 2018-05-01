@@ -493,10 +493,15 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
 A dark theme with azure accents with autoshrinking sidebar showing just the favicons, hidden scrollbar. 
 Mozilla Firefox 57.0b11 (Developer Edition)
 
+**Note:** _**Use [Tab Center Redux 0.6.0](https://addons.mozilla.org/en-US/firefox/addon/tab-center-redux/versions/0.6.0) ─ CSS displays improperly with later verisons.**_
+
+
 This theme assumes that you use Firefox 57+ with Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
-**Update 2018-01-29 | Tested and Working with Firefox Nightly 60.0a1**
+
+**Update 2018-5-01 | Tested and Working with Firefox Nightly 60.0b16**
+**Update 2018-1-29 | Tested and Working with Firefox Nightly 60.0a1**
 <br>**Modern-B | Uses a White Background for .tab.active:hover:not(.pinned)**
 
 ### [Install](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
