@@ -23,6 +23,23 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
+## Disable tab close button [#363](https://github.com/eoger/tabcenter-redux/issues/363)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+/* Hide close button */
+.tab-close {
+  display: none;
+}
+/* Fix title gradient */
+.tab:hover:not(.pinned) > .tab-title-wrapper {
+  mask-image: linear-gradient(to left, transparent 0, black 2em);
+}
+```
+</details>
+
 ## Disable tab loading burst
 
 <details>
