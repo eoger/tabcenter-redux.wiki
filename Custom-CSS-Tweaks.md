@@ -156,8 +156,11 @@ body.dark-theme .tab .tab-icon {
 <summary>Show/Hide CSS</summary>
 
 ```css
-#tabbrowser-tabs {
+#main-window:not([customizing]) #TabsToolbar {
   visibility: collapse;
+}
+#navigator-toolbox {
+  margin-top: 1px;
 }
 ```
 In [about:config](http://kb.mozillazine.org/About:config), it's recommended to set `browser.tabs.drawInTitlebar` to `false` after applying this tweak.
