@@ -23,7 +23,7 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Disable tab close button [#363](https://github.com/eoger/tabcenter-redux/issues/363)
+## Hide tab close button [#363](https://github.com/eoger/tabcenter-redux/issues/363)
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -40,7 +40,7 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Disable tab loading burst
+## Hide tab loading burst
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -52,7 +52,7 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Disable attention indicator on pinned tabs
+## Hide attention indicator on pinned tabs
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -152,22 +152,24 @@ body.dark-theme .tab .tab-icon {
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
+### Step 1
 <details>
 <summary>Show/Hide CSS</summary>
 
 ```css
-#main-window:not([customizing]) #TabsToolbar {
+#main-window:not([customizing]):not([tabsintitlebar="true"]) #TabsToolbar {
   visibility: collapse;
 }
 #navigator-toolbox {
   margin-top: 1px;
 }
 ```
-In [about:config](http://kb.mozillazine.org/About:config), it's recommended to set `browser.tabs.drawInTitlebar` to `false` after applying this tweak.
-
 </details>
 
-## Hide the horizontal tab strip and reveal it when showing the menu bar (ALT in most systems) [#15](https://github.com/eoger/tabcenter-redux/issues/15)
+### Step 2
+In [about:config](http://kb.mozillazine.org/About:config), set `browser.tabs.drawInTitlebar` to `false`.
+
+### Show tab strip if menu bar is visible
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -181,7 +183,7 @@ In [about:config](http://kb.mozillazine.org/About:config), it's recommended to s
 
 ## Hide sidebar with only one tab open
 
-You must install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-count-in-window-title/) extension for this tweak to work.
+### Step 1
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -193,6 +195,9 @@ You must install the [Tab Count in Window Title](https://addons.mozilla.org/addo
 ```
 
 </details>
+
+### Step 2
+Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-count-in-window-title/) extension.
 
 ## Move sidebar header to the bottom
 
@@ -209,7 +214,7 @@ You must install the [Tab Count in Window Title](https://addons.mozilla.org/addo
 ```
 </details>
 
-## Hide header at top of the sidebar
+## Hide sidebar header
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -220,13 +225,19 @@ You must install the [Tab Count in Window Title](https://addons.mozilla.org/addo
 }
 ```
 
-Or for Tab Center Redux only:
+</details>
+
+### For Tab Center Redux only:
+
+<details>
+<summary>Show/Hide CSS</summary>
 
 ```css
 #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header {
   visibility: collapse;
 }
 ```
+
 </details>
 
 ## Sidebar header improvements for dark theme [#244](https://github.com/eoger/tabcenter-redux/issues/244)
