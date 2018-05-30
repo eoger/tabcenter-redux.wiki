@@ -150,6 +150,8 @@ body.dark-theme .tab .tab-icon {
 
 # For [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin)
 
+In order to use the following tweaks, place a file called 'userChrome.css' in a directory called 'chrome' inside your user profile directory. By default, you need to create them manually. You can then add your desired tweaks to the file.
+
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
 ### Step 1
