@@ -6,7 +6,7 @@ To add custom CSS, open the extension's preferences page by either:
 
 You will find the Custom CSS at the bottom of that page.
 
-## Use reversed tab order
+## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 
 <details>
 <summary>Show/Hide CSS</summary>
