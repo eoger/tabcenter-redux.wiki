@@ -148,7 +148,7 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
-# For [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css)
+# For [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin)
 
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
@@ -419,7 +419,7 @@ body.dark-theme .tab:not(.active) .tab-loading-burst.bursting::before {
 ```
 </details>
 
-### [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css):
+### [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin):
 
 
 <details>
