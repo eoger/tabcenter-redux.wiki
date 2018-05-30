@@ -173,7 +173,7 @@ You can then add your desired tweaks to the file.
 </details>
 
 ### Step 2
-Navigate to [about:config](http://kb.mozillazine.org/About:config), set `browser.tabs.drawInTitlebar` to `false`.
+Navigate to [about:config](http://kb.mozillazine.org/About:config) and toggle `browser.tabs.drawInTitlebar` to `false`.
 
 ### Show tab strip if menu bar is visible
 
