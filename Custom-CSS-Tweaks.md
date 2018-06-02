@@ -6,6 +6,18 @@ To add custom CSS, open the extension's preferences page by either:
 
 You will find the Custom CSS at the bottom of that page.
 
+## Change styling of unread tabs [#283](https://github.com/eoger/tabcenter-redux/issues/283)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab[notselectedsinceload="true"] {
+  font-style: italic;
+}
+```
+</details>
+
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 
 <details>
@@ -19,6 +31,53 @@ You will find the Custom CSS at the bottom of that page.
 }
 .tab.pinned {
   order: 1;
+}
+```
+</details>
+
+## Reduce height of tabs in compact mode
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist-wrapper.shrinked .tab:not(.pinned) {
+  height: 29px !important;
+}
+```
+</details>
+
+## Add white outline around favicons (dark theme)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+body.dark-theme .tab .tab-icon {
+  filter: url('data:image/svg+xml;,<svg xmlns="http://www.w3.org/2000/svg"><filter id="s"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -0.2125 -0.7154 -0.0721 1 0" /><feMorphology operator="dilate" radius="1"/><feComponentTransfer><feFuncA type="gamma" offset="0" amplitude="1" exponent="2"/></feComponentTransfer><feGaussianBlur stdDeviation="0.5"/><feComposite in="SourceGraphic" operator="over"/></filter></svg>#s');
+}
+```
+</details>
+
+## Autohide scrollbar
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab {
+  max-width: 100vw;
+}
+#tablist {
+  margin-right: -19px; /* Value from KDE's Breeze theme; adjust as needed */
+  transition: margin-right 0s 1s;
+}
+#tablist:hover {
+  margin-right: 0px;
+  transition: margin-right 0s 4s;
+}
+#tablist-wrapper {
+  overflow-x: hidden;
 }
 ```
 </details>
@@ -89,65 +148,6 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
-## Reduce height of compact tabs
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-#tablist-wrapper.shrinked .tab:not(.pinned) {
-  height: 29px !important;
-}
-```
-</details>
-
-## Autohide scrollbar
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-.tab {
-  max-width: 100vw;
-}
-#tablist {
-  margin-right: -19px; /* Value from KDE's Breeze theme; adjust as needed */
-  transition: margin-right 0s 1s;
-}
-#tablist:hover {
-  margin-right: 0px;
-  transition: margin-right 0s 4s;
-}
-#tablist-wrapper {
-  overflow-x: hidden;
-}
-```
-</details>
-
-## Change styling of unread tabs [#283](https://github.com/eoger/tabcenter-redux/issues/283)
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-.tab[notselectedsinceload="true"] {
-  font-style: italic;
-}
-```
-</details>
-
-## Add white outline around favicons (dark theme)
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-body.dark-theme .tab .tab-icon {
-  filter: url('data:image/svg+xml;,<svg xmlns="http://www.w3.org/2000/svg"><filter id="s"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -0.2125 -0.7154 -0.0721 1 0" /><feMorphology operator="dilate" radius="1"/><feComponentTransfer><feFuncA type="gamma" offset="0" amplitude="1" exponent="2"/></feComponentTransfer><feGaussianBlur stdDeviation="0.5"/><feComposite in="SourceGraphic" operator="over"/></filter></svg>#s');
-}
-```
-</details>
-
 # For [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin)
 
 To use the following tweaks, first:
@@ -205,21 +205,6 @@ Navigate to [about:config](http://kb.mozillazine.org/About:config) and toggle `b
 ### Step 2
 Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-count-in-window-title/) extension.
 
-## Move sidebar header to the bottom
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-#sidebar-box {
-  -moz-box-direction: reverse;
-}
-#sidebar-switcher-arrow {
-  transform: rotate(180deg);
-}
-```
-</details>
-
 ## Hide sidebar header
 
 <details>
@@ -246,6 +231,34 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 
 </details>
 
+## Reduce height of sidebar header
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#sidebar-box #sidebar-header * {
+  margin-top: -3px !important;
+  margin-bottom: -3px !important;
+}
+```
+</details>
+
+## Move sidebar header to the bottom
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#sidebar-box {
+  -moz-box-direction: reverse;
+}
+#sidebar-switcher-arrow {
+  transform: rotate(180deg);
+}
+```
+</details>
+
 ## Sidebar header improvements for dark theme [#244](https://github.com/eoger/tabcenter-redux/issues/244)
 
 <details>
@@ -263,19 +276,6 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 #sidebar-switcher-target,
 #sidebar-close {
   filter: invert(100%);
-}
-```
-</details>
-
-## Reduce height of sidebar header
-
-<details>
-<summary>Show/Hide CSS</summary>
-
-```css
-#sidebar-box #sidebar-header * {
-  margin-top: -3px !important;
-  margin-bottom: -3px !important;
 }
 ```
 </details>
@@ -565,6 +565,8 @@ Note: Close tabs by moving the cursor to the end of the tab and clicking. The cl
 
 
 ## JZersche's Dark Context Menus
+<details>
+<summary>Show/Hide Info</summary>
 Changes the Context Menus to match the Dark Theme.<br />
 **2018-03-06 | Tested and Working with Firefox Developer Edition 60.0b1**
 
@@ -579,3 +581,4 @@ Changes the Context Menus to match the Dark Theme.<br />
 <br>Use #064e9d for Blue ─ Add 99 to the end for transparency.
 <br>Use #31363b for Dark ─ Add 99 to the end for transparency.
 <br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/4qvQ8Pu.png" width="98%" /></a>
+</details>
