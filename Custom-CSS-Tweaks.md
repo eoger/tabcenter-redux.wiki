@@ -1,4 +1,4 @@
-# For Tab Center Redux
+# Tab Center Redux tweaks
 
 To add custom CSS, open the extension's preferences page by either:
 - Clicking on the gear icon in the sidebar.
@@ -124,7 +124,7 @@ body.dark-theme .tab .tab-icon {
 
 </details>
 
-## Hide the top menu (New Tab/Search)
+## Hide top menu (New Tab/Search)
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -136,7 +136,7 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
-## Hide the New Tab button
+## Hide New Tab button
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -148,7 +148,7 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
-# For [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin)
+# [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin) tweaks
 
 To use the following tweaks, first:
 1. Navigate to `about:support` and open your profile folder.
