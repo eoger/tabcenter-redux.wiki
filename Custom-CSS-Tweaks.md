@@ -582,3 +582,86 @@ Changes the Context Menus to match the Dark Theme.<br />
 <br>Use #31363b for Dark ─ Add 99 to the end for transparency.
 <br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/4qvQ8Pu.png" width="98%" /></a>
 </details>
+
+## wwalther's Minimal Light Theme
+
+An extremely minimal customization to the default light theme of firefox.
+
+<a href="https://d4dupw.by.files.1drv.com/y4myiUt-x78zDM141y9I6BXJXrziXR8jAl4wQPmH5CwYVZiHKaucN8TwlWGqhYMKNmIG93fPHE73-9K1phOGvQIjzPRBvmcazGJdsQ33hgzEcwWPQAbDhkiHouBzx4VkN5itLNws_c_tJSjVBkv5BRk9XtaqARwVBzH2lT7SX3CbpBwcJ4o_L2OYHpkDmCO93OWt7DeYqAp03dkYdy7bCPavA?width=1920&height=1200&cropmode=none" target="_blank" rel="noopener"><img src="https://d4dupw.by.files.1drv.com/y4myiUt-x78zDM141y9I6BXJXrziXR8jAl4wQPmH5CwYVZiHKaucN8TwlWGqhYMKNmIG93fPHE73-9K1phOGvQIjzPRBvmcazGJdsQ33hgzEcwWPQAbDhkiHouBzx4VkN5itLNws_c_tJSjVBkv5BRk9XtaqARwVBzH2lT7SX3CbpBwcJ4o_L2OYHpkDmCO93OWt7DeYqAp03dkYdy7bCPavA?width=1920&height=1200&cropmode=none" width="49%" /></a>
+<a href="https://d4d1uw.by.files.1drv.com/y4mD6NTQRMztyMT-UNLeScSSHo9zp-1sK5kMUWfchQvIVeigY4EsPeFoZm_ohnRt9fdDs8NMdcsP48-6elYMAIWb5e8quFz18KtVYpNNEAUTuYieqCPyohqqvqxtmRaqNA-PB2lNkvDMMfluykBDHvk5qRoaPAysAUqZlDUZqM0AMnRX132TDalzlNGOGHHbPRODj5SMSxreZH-gBqo3IIMhw?width=1920&height=1200&cropmode=none" target="_blank" rel="noopener"><img src="https://d4d1uw.by.files.1drv.com/y4mD6NTQRMztyMT-UNLeScSSHo9zp-1sK5kMUWfchQvIVeigY4EsPeFoZm_ohnRt9fdDs8NMdcsP48-6elYMAIWb5e8quFz18KtVYpNNEAUTuYieqCPyohqqvqxtmRaqNA-PB2lNkvDMMfluykBDHvk5qRoaPAysAUqZlDUZqM0AMnRX132TDalzlNGOGHHbPRODj5SMSxreZH-gBqo3IIMhw?width=1920&height=1200&cropmode=none" width="49%" /></a>
+
+### Recommended Settings
+
+```
+Firefox (Hamburger Menu) >> Customize >> Themes >> Light
+FireFox (Hamburger Menu) >> Customize >> Density >> Compact
+Tab Center Redux >> Settings >> Compact Mode : Always
+
+Move Tab Redux Icon to the left most postion on the bar, and put a Flexible Space next to it.
+This will be your easiest way to still have a drag handle for th window.
+```
+
+### [CSS Code:](#for-tab-center-redux)
+
+<details>
+
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist-wrapper.shrinked .tab:not(.pinned) 
+{
+  height: 32px !important;
+}
+.tab[notselectedsinceload="true"] 
+{
+  font-style: italic;
+}
+```
+
+</details>
+
+### [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin):
+
+
+<details>
+
+<summary>Show/Hide CSS</summary>
+
+```css
+@-moz-document url("chrome://browser/content/browser.xul")
+{
+	#titlebar-buttonbox
+	{
+		height: 32px !important;
+	}
+	#titlebar
+	{
+		margin-bottom: -32px !important;
+	}
+	#nav-bar
+	{
+		margin-right: 138px;
+		height: 32px !important;
+		-moz-box-ordinal-group: 1 !important;
+	}
+	#TabsToolbar
+	{
+		-moz-box-ordinal-group: 4 !important;
+		visibility: collapse !important;
+	}
+	#toolbar-menubar
+	{
+		-moz-box-ordinal-group: 3 !important;
+	}
+	#PersonalToolbar
+	{
+		-moz-box-ordinal-group: 2 !important;
+	}
+	#sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header 
+	{
+		visibility: collapse;
+	}
+}
+```
+
+</details>
