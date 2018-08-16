@@ -596,7 +596,7 @@ FireFox (Hamburger Menu) >> Customize >> Density >> Compact
 Tab Center Redux >> Settings >> Compact Mode : Always
 ```
 
-**Move the Tab Redux Icon to the left most position on the main toolbar, and insert a flexible space next to it.**
+**Move the Tab Redux Icon to the left most position on the main toolbar, and insert a flexible space next to it.**<br>
 **This will be the best way to still have a drag handle for control over the width of the Tab sidebar.**
 
 ### [CSS Code:](#for-tab-center-redux)
