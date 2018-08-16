@@ -587,7 +587,8 @@ Changes the Context Menus to match the Dark Theme.<br />
 
 An extremely minimal adaption to match the default light theme of Firefox.
 
-<br><a href="https://github.com/JZersche/mozilla-zdark-tcr/tree/flat" target="_blank" rel="noopener"><img src="https://i.imgur.com/oWFg0OO.png" width="98%" /></a>
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/Fgu7umi.png" width="98%" /></a>
+<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/55d4ToO.png" width="98%" /></a>
 
 ### Recommended Settings
 ```
