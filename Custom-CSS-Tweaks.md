@@ -587,8 +587,8 @@ Changes the Context Menus to match the Dark Theme.<br />
 
 An extremely minimal adaption to match the default light theme of Firefox.
 
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/Fgu7umi.png" width="49%" /></a>
-<br><a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/55d4ToO.png" width="49%" /></a>
+<a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/Fgu7umi.png" width="49%" /></a>
+<a href="#" target="_blank" rel="noopener"><img src="https://i.imgur.com/55d4ToO.png" width="49%" /></a>
 
 ### Recommended Settings
 ```
