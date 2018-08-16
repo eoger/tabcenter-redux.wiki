@@ -585,26 +585,23 @@ Changes the Context Menus to match the Dark Theme.<br />
 
 ## wwalther's Minimal Light Theme
 
-An extremely minimal customization to the default light theme of firefox.
+An extremely minimal adaption to match the default light theme of Firefox.
 
-<a href="https://d4dupw.by.files.1drv.com/y4myiUt-x78zDM141y9I6BXJXrziXR8jAl4wQPmH5CwYVZiHKaucN8TwlWGqhYMKNmIG93fPHE73-9K1phOGvQIjzPRBvmcazGJdsQ33hgzEcwWPQAbDhkiHouBzx4VkN5itLNws_c_tJSjVBkv5BRk9XtaqARwVBzH2lT7SX3CbpBwcJ4o_L2OYHpkDmCO93OWt7DeYqAp03dkYdy7bCPavA?width=1920&height=1200&cropmode=none" target="_blank" rel="noopener"><img src="https://d4dupw.by.files.1drv.com/y4myiUt-x78zDM141y9I6BXJXrziXR8jAl4wQPmH5CwYVZiHKaucN8TwlWGqhYMKNmIG93fPHE73-9K1phOGvQIjzPRBvmcazGJdsQ33hgzEcwWPQAbDhkiHouBzx4VkN5itLNws_c_tJSjVBkv5BRk9XtaqARwVBzH2lT7SX3CbpBwcJ4o_L2OYHpkDmCO93OWt7DeYqAp03dkYdy7bCPavA?width=1920&height=1200&cropmode=none" width="49%" /></a>
-<a href="https://d4d1uw.by.files.1drv.com/y4mD6NTQRMztyMT-UNLeScSSHo9zp-1sK5kMUWfchQvIVeigY4EsPeFoZm_ohnRt9fdDs8NMdcsP48-6elYMAIWb5e8quFz18KtVYpNNEAUTuYieqCPyohqqvqxtmRaqNA-PB2lNkvDMMfluykBDHvk5qRoaPAysAUqZlDUZqM0AMnRX132TDalzlNGOGHHbPRODj5SMSxreZH-gBqo3IIMhw?width=1920&height=1200&cropmode=none" target="_blank" rel="noopener"><img src="https://d4d1uw.by.files.1drv.com/y4mD6NTQRMztyMT-UNLeScSSHo9zp-1sK5kMUWfchQvIVeigY4EsPeFoZm_ohnRt9fdDs8NMdcsP48-6elYMAIWb5e8quFz18KtVYpNNEAUTuYieqCPyohqqvqxtmRaqNA-PB2lNkvDMMfluykBDHvk5qRoaPAysAUqZlDUZqM0AMnRX132TDalzlNGOGHHbPRODj5SMSxreZH-gBqo3IIMhw?width=1920&height=1200&cropmode=none" width="49%" /></a>
+<br><a href="https://github.com/JZersche/mozilla-zdark-tcr/tree/flat" target="_blank" rel="noopener"><img src="https://i.imgur.com/ew9ZjNz.png" width="98%" /></a>
 
 ### Recommended Settings
-
 ```
 Firefox (Hamburger Menu) >> Customize >> Themes >> Light
 FireFox (Hamburger Menu) >> Customize >> Density >> Compact
 Tab Center Redux >> Settings >> Compact Mode : Always
-
-Move Tab Redux Icon to the left most postion on the bar, and put a Flexible Space next to it.
-This will be your easiest way to still have a drag handle for th window.
 ```
+
+**Move the Tab Redux Icon to the left most position on the main toolbar, and insert a flexible space next to it. **
+**This will be the best way to still have a drag handle for control over the width of the Tab sidebar.**
 
 ### [CSS Code:](#for-tab-center-redux)
 
 <details>
-
 <summary>Show/Hide CSS</summary>
 
 ```css
