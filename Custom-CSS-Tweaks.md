@@ -111,6 +111,27 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Hide tab context menu items ([#93](https://github.com/eoger/tabcenter-redux/issues/93#issuecomment-412805164))
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.contextmenu li:nth-child(01), /* Reload Tab */
+.contextmenu li:nth-child(02), /* Mute Tab */
+.contextmenu li:nth-child(04), /* Pin Tab */
+.contextmenu li:nth-child(05), /* Duplicate Tab */
+.contextmenu li:nth-child(06), /* Move to New Window */
+.contextmenu li:nth-child(08), /* Reload All Tabs */
+.contextmenu li:nth-child(09), /* Close Tabs Underneath */
+.contextmenu li:nth-child(10), /* Close Other Tabs */
+.contextmenu li:nth-child(12), /* Undo Close Tab */
+.contextmenu li:nth-child(13) /* Close Tab */
+{
+display: none;
+}
+```
+</details>
+
 ## Hide attention indicator on pinned tabs
 
 <details>
