@@ -180,6 +180,7 @@ You can then add your desired tweaks to the file.
 ## Hide the horizontal tab strip [#15](https://github.com/eoger/tabcenter-redux/issues/15)
 
 ### Step 1
+Add the following CSS to your [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin) file.
 <details>
 <summary>Show/Hide CSS</summary>
 
