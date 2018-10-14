@@ -682,3 +682,46 @@ Tab Center Redux >> Settings >> Compact Mode : Always
 ```
 
 </details>
+
+
+## Tobia's Dark Theme Origin
+
+A simple dark theme that takes the look back to Test Pilot v1.21
+
+<img src="https://i.imgur.com/NLAECgI.png">
+
+### Recommended Extensions
+
+[**Owl**](http://owl.sidhant.io/), to apply a dark theme to the website contents.
+
+### Recommended Settings
+
+- Tab Center Redux > Settings > Dark Theme: Yes
+- Tab Center Redux > Settings > Integrate with current theme: No
+- Tab Center Redux > Settings > Compact mode: Always
+
+### Custom Stylesheet
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+    #topmenu { display: none }
+    .tab-close { width: 34px; height: 34px; right: 0; border-radius: 0 }
+    .tab-close:hover { background-color: #3ff !important; filter: invert(100%); cursor: pointer }
+    .tab-icon { filter: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg"><filter id="s"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -0.2125 -0.7154 -0.0721 1 0" /><feComponentTransfer><feFuncA type="gamma" offset="0" amplitude="3" exponent="0.5"/></feComponentTransfer><feGaussianBlur stdDeviation="1"/><feComposite in="SourceGraphic" operator="over"/></filter></svg>#s') }
+
+    // remove the following 2 lines to get larger tabs
+    .tab { height: 29px !important }
+    .tab-close { width: 29px; height: 29px }
+
+</details>
+
+### UserChrome.css
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+    #sidebar-header { display: none }
+    #tabbrowser-tabs { visibility: collapse }
+
+</details>
