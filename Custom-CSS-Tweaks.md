@@ -145,6 +145,24 @@ display: none;
 
 </details>
 
+## Hide muted audio icon (but keep it clickable)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+/* Hide in fullsize mode */
+#tablist-wrapper .tab-icon-overlay.muted {
+  opacity: .0;
+}
+
+/* Hide in compact mode */
+#tablist-wrapper.shrinked .tab-icon-overlay.muted {
+  opacity: .0;
+}
+```
+</details>
+
 ## Hide top menu (New Tab/Search)
 
 <details>
