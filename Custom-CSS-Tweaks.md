@@ -145,7 +145,7 @@ display: none;
 
 </details>
 
-## Hide muted audio icon (but keep it clickable)
+## Hide muted audio icon (keeps it clickable, good for [Mute Sites by Default](https://github.com/abba23/mute-sites-by-default/issues/1))
 
 <details>
 <summary>Show/Hide CSS</summary>
