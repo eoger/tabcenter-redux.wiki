@@ -59,6 +59,34 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Change colors of icon border + bg, thumbnail border + bg
+
+![Demonstration of less-bright icon/border colors on a dark theme](https://i.imgur.com/ImHEnq8.png)
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+/* color for icon border + transparent icon bg */
+#tablist-wrapper:not(.shrinked) #tablist .tab-icon-wrapper,
+#tablist-wrapper:not(.shrinked) #pinnedtablist:not(.compact){
+  background-color: silver;
+}
+
+/* color for thumbnail border */
+#tablist-wrapper:not(.shrinked) #tablist .tab-meta-image.has-thumbnail,
+#tablist-wrapper:not(.shrinked) #pinnedtablist:not(.compact) .tab-meta-image.has-thumbnail {
+    border: 2px solid silver;
+}
+
+/* color for thumbnail bg color */
+#tablist-wrapper:not(.shrinked) #tablist .tab-meta-image,
+#tablist-wrapper:not(.shrinked) #pinnedtablist:not(.compact) .tab-meta-image  {
+  background-color: #38383D;
+}
+```
+</details>
+
 ## Autohide scrollbar
 
 <details>
