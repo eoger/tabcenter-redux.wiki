@@ -18,6 +18,21 @@ You will find the Custom CSS at the bottom of that page.
 ```
 </details>
 
+## Reduce the dimming of unloaded/discarded tabs
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+.tab.discarded .tab-title {
+    opacity: 0.65; /* default is 0.5 */
+}
+.tab.discarded .tab-meta-image {
+    opacity: 0.6; /* default is 0.45 */
+}
+```
+</details>
+
 ## Use reversed tab order [#202](https://github.com/eoger/tabcenter-redux/issues/202)
 
 <details>
