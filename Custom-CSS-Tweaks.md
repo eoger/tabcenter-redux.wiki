@@ -140,6 +140,18 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Make scrollbar thinner
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist {
+  scrollbar-width: thin;
+}
+```
+</details>
+
 ## Hide tab close button [#363](https://github.com/eoger/tabcenter-redux/issues/363)
 
 <details>
