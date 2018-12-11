@@ -125,6 +125,21 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Move scrollbar to the left
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist {
+  direction: rtl;
+}
+.tab {
+  direction: ltr;
+}
+```
+</details>
+
 ## Hide tab close button [#363](https://github.com/eoger/tabcenter-redux/issues/363)
 
 <details>
