@@ -650,14 +650,12 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 
 **Visit [JZersche's zTCR Wiki Page](https://github.com/JZersche/mozilla-zdark-tcr/wiki/CSS-Tweaks-%E2%94%80-TCR-v0.6.0) for more information.**
 
-**Note:** _**Use [Tab Center Redux 0.6.0](https://addons.mozilla.org/en-US/firefox/addon/tab-center-redux/versions/0.6.0) ─ CSS displays improperly with later verisons.**_
+**Note:** _**Use [Tab Center Redux 0.6.0](https://addons.mozilla.org/en-US/firefox/addon/tab-center-redux/versions/0.6.0) ─ CSS displays improperly with later versions.**_
 
-
-
-This theme assumes that you use Firefox 57+ with Dark theme enabled, 
+This theme assumes that you use Firefox 57+ with the Dark theme enabled, 
 In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
 
-**Update 2018-8-15 | Tested and Working with Firefox Nightly 60.0a1 ─> 60.0b16**
+**Update 2018-12-25 | Tested and Working with Firefox Nightly 57.0b11 ─> 65.0b6**
 **May work with older/newer versions also.**
 
 ### [Install](https://github.com/JZersche/mozilla-zdark-tcr/tree/modern)
