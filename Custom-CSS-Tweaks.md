@@ -402,7 +402,7 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 ```
 </details>
 
-## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103)
+## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103) ([video preview](https://youtu.be/Y_rTY8tTAO8))
 
 <details>
 <summary>Show/Hide CSS</summary>
@@ -412,7 +412,7 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
  * browser.tabs.drawInTitlebar to false in about:config
  */
 
-#tabbrowser-tabs {
+#TabsToolbar {
   visibility: collapse !important;
 }
 
@@ -432,8 +432,8 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
   max-width: 20vw !important;
 }
 
-#sidebar-header,
-#sidebar-splitter {
+#sidebar-splitter,
+#sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] #sidebar-header {
   display: none;
 }
 
@@ -442,17 +442,17 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
  * You need to subtract the height of the panels above sidebar: nav bar,
  * bokmarks bar, sidebar header, etc. -- whichever you have enabled.
  * 
- * 42px subtracted below is the height of the nav bar with default theme.
+ * 43px subtracted below is the height of the nav bar with default theme.
  * I don't have bookmarks bar enabled, and sidebar header is hidden with
  * CSS above, so this is all I need to do.
  * 
- * Compact theme nav bar height is 29px btw, if you use that.
+ * Compact nav bar height is 37px btw, if you use that.
  */
 #sidebar {
-  height: calc(100vh - 42px); 
+  height: calc(100vh - 43px);
 }
 
-#appcontent {
+#sidebar-box:not([hidden]) ~ #appcontent {
   margin-left: 4vw;
 }
 
