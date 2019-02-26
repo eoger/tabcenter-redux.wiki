@@ -305,7 +305,7 @@ Navigate to [about:config](http://kb.mozillazine.org/About:config) and toggle `b
 <summary>Show/Hide CSS</summary>
 
 ```css
-#main-window[titlepreface="[1] "] #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] {
+#main-window[titlepreface^="[1] "] #sidebar-box[sidebarcommand="_0ad88674-2b41-4cfb-99e3-e206c74a0076_-sidebar-action"] {
   visibility: collapse;
 }
 ```
