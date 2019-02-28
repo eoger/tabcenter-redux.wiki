@@ -102,6 +102,18 @@ body.dark-theme .tab .tab-icon {
 ```
 </details>
 
+## Hide scrollbar
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist {
+  scrollbar-width: none;
+}
+```
+</details>
+
 ## Autohide scrollbar
 
 <details>
@@ -121,6 +133,21 @@ body.dark-theme .tab .tab-icon {
 }
 #tablist-wrapper {
   overflow-x: hidden;
+}
+```
+</details>
+<br/>
+
+For Firefox 64 and ulterior, with no animation (hiding of scrollbar can’t be animated with `scrollbar-width`):
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#tablist {
+  scrollbar-width: none;
+}
+#tablist:hover {
+  scrollbar-width: auto;
 }
 ```
 </details>
