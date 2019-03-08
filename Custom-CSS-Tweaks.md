@@ -108,7 +108,7 @@ body.dark-theme .tab .tab-icon {
 <summary>Show/Hide CSS</summary>
 
 ```css
-#tablist {
+#tablist-wrapper {
   scrollbar-width: none;
 }
 ```
