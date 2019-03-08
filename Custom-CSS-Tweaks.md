@@ -284,6 +284,20 @@ display: none;
 ```
 </details>
 
+## Hide New Tab button label
+
+The button is still present, but is reduced to just the the plus icon.
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#newtab-label {
+  display: none;
+}
+```
+</details>
+
 # [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin) tweaks
 
 To use the following tweaks, first:
