@@ -693,8 +693,12 @@ Mozilla Firefox 57.0b11 (Developer Edition)
 
 **Note:** _**Use [Tab Center Redux 0.6.0](https://addons.mozilla.org/en-US/firefox/addon/tab-center-redux/versions/0.6.0) ─ CSS displays improperly with later versions.**_
 
-This theme assumes that you use Firefox 57+ with the Dark theme enabled, 
-In the Tab Center Redux's settings, Enable the dark theme, and set Compact to 'Always'.
+This theme assumes that you use Firefox 57+.
+### Recommended Settings
+
+- Tab Center Redux > Settings > Dark Theme: Yes
+- Tab Center Redux > Settings > Compact mode: Always
+- Tab Center Redux > Settings > Compact Pinned Tabs
 
 **NEW UPDATE! | <b> Use the new userChrome.css here instead: <br> [NEW userChrome.css](https://pastebin.com/raw/vfAXxjfr) </b>**<br><br>
 **Update 2019-4-26 | Tested and Working with Firefox Nightly 57.0b11 ─> 67.0b15**
