@@ -298,6 +298,22 @@ The button is still present, but is reduced to just the the plus icon.
 ```
 </details>
 
+## Move top menu (New Tab/Search Tabs) down
+
+The top menu is the same, but moves to the bottom.
+
+<details>
+<summary>Show/Hide CSS</summary>
+
+```css
+#topmenu {
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+}
+```
+</details>
+
 # [userChrome.css](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/Tutorial/Modifying_the_Default_Skin) tweaks
 
 To use the following tweaks, first:
