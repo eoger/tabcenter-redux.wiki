@@ -311,6 +311,9 @@ The top menu is the same, but moves to the bottom.
   bottom: 0px;
   width: 100%;
 }
+#tablist{
+  height: 90%;
+}
 ```
 </details>
 
