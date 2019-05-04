@@ -307,12 +307,7 @@ The top menu is the same, but moves to the bottom.
 
 ```css
 #topmenu {
-  position: absolute;
-  bottom: 0px;
-  width: 100%;
-}
-#tablist{
-  height: 90%;
+  order: 2;
 }
 ```
 </details>
