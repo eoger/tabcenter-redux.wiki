@@ -515,6 +515,10 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
   margin-left: 0;
 }
 
+#main-window[inFullscreen] #sidebar-box:not([hidden]) ~ #appcontent {                                                                                           
+  margin-left: 0;                                                                                                                                               
+}  
+
 #main-window[inFullscreen] #sidebar {
   height: 100vh;
 }
