@@ -472,6 +472,7 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 }
 
 #sidebar-box {
+  display: block;
   overflow: hidden;
   min-width: 4vw;
   max-width: 4vw;
