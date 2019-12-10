@@ -464,63 +464,73 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 
 ```css
 /* Windows users might also want to consider setting
- * browser.tabs.drawInTitlebar to false in about:config
- */
+  * browser.tabs.drawInTitlebar to false in about:config
+  */
 
 #TabsToolbar {
   visibility: collapse !important;
 }
 
+#navigator-toolbox {
+  border-bottom: 0 !important;
+}
+
 #sidebar-box {
-  display: block;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
-  min-width: 4vw;
-  max-width: 4vw;
+  width: 35px;
   position: fixed;
   transition: all 0.2s ease;
-  border-right: 1px solid #ddd;
+  border-right: 1px solid #333; /* Adjust to fit your theme */
 }
 
 #sidebar-box:hover,
 #sidebar-header,
 #sidebar {
-  min-width: 20vw !important;
-  max-width: 20vw !important;
+  width: 20vw !important;
 }
 
-#sidebar-header,
 #sidebar-splitter {
   display: none;
 }
 
 /*
- * ADJUST!
- * You need to subtract the height of the panels above sidebar: nav bar,
- * bokmarks bar, sidebar header, etc. -- whichever you have enabled.
- * 
- * 43px subtracted below is the height of the nav bar with default theme.
- * I don't have bookmarks bar enabled, and sidebar header is hidden with
- * CSS above, so this is all I need to do.
- * 
- * Compact nav bar height is 37px btw, if you use that.
- */
+  * Adjust to your settings!
+  * You need to subtract the height of the panels above sidebar: nav bar,
+  * bookmarks bar, etc. -- whichever is enabled/displayed.
+  *
+  * You can see which mode (normal, compact or touch) you’re in by going to:
+  * Firefox Menu → Customize… (at the bottom of the screen) → Density
+  *
+  *                | normal | compact | touch
+  * Menu bar       |  27px  |   27px  |  27px
+  * Tab bar        |  33px  |   29px  |  41px
+  * Nav bar        |  40px  |   32px  |  40px
+  * Bookmarks bar  |  23px  |   21px  |  27px
+  *
+  * Example:
+  * - tab bar is hidden with CSS above (0px)
+  * - menu and bookmarks bar are hidden by default (0px)
+  * - that only leaves nav bar = 40px in normal mode (default)
+  */
+#sidebar-box {
+  height: calc(100vh - 40px);
+}
+
 #sidebar {
-  height: calc(100vh - 43px);
+  flex-grow: 1;
 }
 
 #sidebar-box:not([hidden]) ~ #appcontent {
-  margin-left: 4vw;
+  margin-left: 35px;
 }
 
 #main-window[inFullscreen][inDOMFullscreen] #appcontent {
   margin-left: 0;
 }
 
-#main-window[inFullscreen] #sidebar-box:not([hidden]) ~ #appcontent {                                                                                           
-  margin-left: 0;                                                                                                                                               
-}  
-
-#main-window[inFullscreen] #sidebar {
+#main-window[inFullscreen] #sidebar-box {
   height: 100vh;
 }
 ```
