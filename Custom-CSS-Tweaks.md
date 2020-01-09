@@ -457,7 +457,7 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
 ```
 </details>
 
-## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103) ([video preview](https://youtu.be/Y_rTY8tTAO8))
+## Floating auto-shrinking sidebar [#103](https://github.com/eoger/tabcenter-redux/issues/103) ([video preview](https://youtu.be/bonasv2q98U))
 
 <details>
 <summary>Show/Hide CSS</summary>
