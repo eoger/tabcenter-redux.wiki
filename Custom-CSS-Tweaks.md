@@ -481,6 +481,7 @@ Install the [Tab Count in Window Title](https://addons.mozilla.org/addon/tab-cou
   overflow: hidden;
   width: 35px;
   position: fixed;
+  z-index: 1;
   transition: all 0.2s ease;
   border-right: 1px solid #333; /* Adjust to fit your theme */
 }
