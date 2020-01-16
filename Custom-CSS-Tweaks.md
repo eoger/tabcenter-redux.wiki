@@ -112,6 +112,22 @@ body.dark-theme .tab .tab-icon {
   scrollbar-width: none;
 }
 ```
+
+Note that this won't work on macOS. To hide the scrollbar there, add:
+
+```css
+.tab-close {
+  margin-right: 17px;
+}
+```
+
+And in `userChrome.css`, add:
+
+```css
+#sidebar-box #sidebar {
+  margin-right: -17px;
+}
+```
 </details>
 
 ## Autohide scrollbar
