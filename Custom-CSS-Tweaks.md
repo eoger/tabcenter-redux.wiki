@@ -354,7 +354,7 @@ Add the following CSS to your [userChrome.css](https://developer.mozilla.org/en-
 </details>
 
 ### Step 2
-Navigate to [about:config](http://kb.mozillazine.org/About:config) and toggle `browser.tabs.drawInTitlebar` to `false`.
+Navigate to [about:config](http://kb.mozillazine.org/About:config) and toggle `browser.tabs.drawInTitlebar` to `false`, and `kit.legacyUserProfileCustomizations.stylesheets` to `true`.
 
 ### Show tab strip if menu bar is visible
 
